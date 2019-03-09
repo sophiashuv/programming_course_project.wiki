@@ -18,9 +18,17 @@
 Як бачимо дані програми розподіляються наступним чином :
 *Статичні дані(вік, вага, назва інсуліну, доза інсуліну(у випадку особливих випадків зазначених лікарем) )
 *Змінні, які вводить користувач(бажані продукти харчування, покази рівня глюкози в крові)
+-----
 === Нефункціональні вимоги до системи ===
-
 Створення сайту з особистим кабінетом користувача та двома типами користувачів: пацієнта та лікаря. Особистий кабінет користувача передбачає наступні вкладки, ілюстровані нижче:
+[[https://github.com/sophiashuv/programming_course_project/blob/master/site_prototipe/page1.png]]
+-----
+[[https://github.com/sophiashuv/programming_course_project/blob/master/site_prototipe/page2.png]]
+-----
+[[https://github.com/sophiashuv/programming_course_project/blob/master/site_prototipe/page3.png]]
+-----
+[[https://github.com/sophiashuv/programming_course_project/blob/master/site_prototipe/page4.png]]
+-----
 ===Опис вхідних даних===
 *1)HTML-сторінки, що містять блоки <tr>- таблиці з необхідними даними
 *2).csv та .xlsx таблиці
