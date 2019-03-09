@@ -21,13 +21,13 @@
 -----
 === Нефункціональні вимоги до системи ===
 Створення сайту з особистим кабінетом користувача та двома типами користувачів: пацієнта та лікаря. Особистий кабінет користувача передбачає наступні вкладки, ілюстровані нижче:
-[[https://github.com/sophiashuv/programming_course_project/blob/master/site_prototipe/page1.png]]
+[[https://github.com/sophiashuv/programming_course_project/blob/master/SitePrototipe/page1.png]]
 -----
-[[https://github.com/sophiashuv/programming_course_project/blob/master/site_prototipe/page2.png]]
+[[https://github.com/sophiashuv/programming_course_project/blob/master/SitePrototipe/page2.png]]
 -----
-[[https://github.com/sophiashuv/programming_course_project/blob/master/site_prototipe/page3.png]]
+[[https://github.com/sophiashuv/programming_course_project/blob/master/SitePrototipe/page3.png]]
 -----
-[[https://github.com/sophiashuv/programming_course_project/blob/master/site_prototipe/page4.png]]
+[[https://github.com/sophiashuv/programming_course_project/blob/master/SitePrototipe/page4.png]]
 -----
 ===Опис вхідних даних===
 *1)HTML-сторінки, що містять блоки <tr>- таблиці з необхідними даними
