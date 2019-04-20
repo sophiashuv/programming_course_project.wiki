@@ -25,7 +25,7 @@
 •	Першочергово продукт задавався словником, у якому ключами були назви характеристик, а значеннями – їх вміст у 100гр продукту.
 •	Проте аби полегшити доступ та зробити пошук даних про продукт рішенням обрали представлення страв як екземпляри класу Product з однаковим набором характеристик(атрибутів) та обрахункових/пошукових дій(методів)
 ==== Діаграми класів ==== 
-[[File:product_diagram.png|link=https://github.com/sophiashuv/programming_course_project/blob/master/product_diagram.png]]	
+[[https://github.com/sophiashuv/programming_course_project/blob/master/product_diagram.png]]	
 ==== Приклад використання Абстрактного типу даних ====
 https://github.com/sophiashuv/programming_course_project/blob/master/scripts/example_product.py 
 
