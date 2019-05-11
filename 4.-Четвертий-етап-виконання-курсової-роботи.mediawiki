@@ -5,7 +5,7 @@ ADT реалізована в модулі( [https://github.com/sophiashuv/progr
 та містить відповідний тестовий модуль([//https://github.com/sophiashuv/programming_course_project/blob/master/food_research/products_research.py test_product.py])   в папці food_research.
 
 ==== Дані, що використовує дослідження продуктів ====
-Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/food_research/ru_database.json ru_database.json]) з даними про продукти, який отриманий шляхом скрапування веб-сторінок та конвертуванням pdf-таблиці.
+Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/food_research/ru_database.json ru_database.json]) з інформацією про продукти, який отриманий шляхом скрапування веб-сторінок та конвертуванням pdf-таблиці.
 Дані налічують 404 види продуктів та містять такі їх характеристики:  
 *	Номер продукту в базі даних
 *	Назва
