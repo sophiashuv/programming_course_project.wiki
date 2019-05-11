@@ -24,4 +24,14 @@ ADT реалізована в модулі( [https://github.com/sophiashuv/progr
 Тому у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/food_research/products_research.py products_research.py]) реалізовані функції,що забезпечують сортування продуктів за вмістом жиру, холестерину та хлібних одиниць як атрибутів екземплярів класу.
 
 ==== Отриманий результат ====
-
+Як результат виконання функцій вищезгаданого модуля для різних блоків даних про продукти ми отримали візуалізовані рейтинги продуктів у категоріях за певною характеристикою.
+Як приклад, у репозитарій завантажено результати для сирів, солодощів, та риби.
+Дані, що були отримані, полегшують користувачеві аналіз продуктів його раціону та є підказкою щодо правильного вибору продукту за його харчовою цінністю.
+*         Приклади дослідження на вміст жиру в діаграмах:
+[[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/sweets_fat.png]]
+[[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/cheeses_fat.png]]
+[[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/fish_fat.png]]
+*         Приклади дослідження на вміст хлібних одиниць в діаграмах:
+[[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/bread_items_sweets.png]]
+[[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/bread_items_cheese.png]]
+[[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/bread_items_fish.png]]
