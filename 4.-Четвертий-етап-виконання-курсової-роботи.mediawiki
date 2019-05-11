@@ -35,3 +35,24 @@ ADT реалізована в модулі( [https://github.com/sophiashuv/progr
 [[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/bread_items_sweets.png]]
 [[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/bread_items_cheese.png]]
 [[https://github.com/sophiashuv/programming_course_project/blob/master/food_research_results/bread_items_fish.png]]
+
+== Sugar level Data Research ==
+
+==== Product ADT ====
+Попередньо у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/insulin_ADT.py]) реалізовано ADT, а також відповідний йому тустовий модуль 
+([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/test_insulin_ADT.py]).
+==== Дані, що використовує дослідження зміни рівня цукру у крові користувача ====
+Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/sugarlevel_research/name_surname.json]) з інформацією про рівень цукру конкретного користувача за час користування програмою. Даний файл створюється за допомогую модуля ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/add_user.py])
+Дані файли містять наступні характеристики:  
+*	Дата
+*	Час
+*	Рівень цукру
+Дослідження складається з двох частин. Перше - це дослідження зміни цукру протягом дня. Так користувач може побачити з якими стрибками змінюються показники рівня глюкози, та у випадку різких стрибків рівня отримати сигнал про необхідність відвідати лікаря.
+
+У модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/sugarlevel_research/user_diagrams.py]) реалізовані функції,що забезпечують створення двох графікив що ілюструють основну суть дослідження: зміну рівня цукру у крові.
+
+==== Отриманий результат ====
+* Приклад, що ілюструє зміну рівня цукру протягом дня
+[[https://github.com/sophiashuv/programming_course_project/blob/master/sugarlevel_research_result/daydiagram.png]]
+* Приклад, що ілюструє зміну рівня цукру протягом останніх семи днів
+[[https://github.com/sophiashuv/programming_course_project/blob/master/sugarlevel_research_result/weekdiagram.png]]
