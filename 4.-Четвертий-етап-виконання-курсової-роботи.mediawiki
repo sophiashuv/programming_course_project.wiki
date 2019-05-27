@@ -1,11 +1,11 @@
 == Food Products Data Research ==
 
 ==== Product ADT ====
-ADT реалізована в модулі( [https://github.com/sophiashuv/programming_course_project/blob/master/food_research/product.py product.py])
-та містить відповідний тестовий модуль([//https://github.com/sophiashuv/programming_course_project/blob/master/food_research/products_research.py test_product.py])   в папці food_research.
+ADT реалізована в модулі( [https://github.com/sophiashuv/programming_course_project/blob/master/scripts/food_research/product.py product.py])
+та містить відповідний тестовий модуль([//https://github.com/sophiashuv/programming_course_project/blob/master/scripts/food_research/test_product.py test_product.py])   в папці food_research.
 
 ==== Дані, що використовує дослідження продуктів ====
-Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/food_research/ru_database.json ru_database.json]) з інформацією про продукти, який отриманий шляхом скрапування веб-сторінок та конвертуванням pdf-таблиці.
+Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/food_research/ru_database.json ru_database.json]) з інформацією про продукти, який отриманий шляхом скрапування веб-сторінок та конвертуванням pdf-таблиці.
 Дані налічують 404 види продуктів та містять такі їх характеристики:  
 *	Номер продукту в базі даних
 *	Назва
@@ -21,7 +21,7 @@ ADT реалізована в модулі( [https://github.com/sophiashuv/progr
 Таким чином, дані з формату JSON перетворили у списки з екземплярами продуктів.
 Це було пророблено для того аби змогти дослідити кожен з отриманих блоків на вміст певних характеристик.
 
-Тому у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/food_research/products_research.py products_research.py]) реалізовані функції,що забезпечують сортування продуктів за вмістом жиру, холестерину та хлібних одиниць як атрибутів екземплярів класу.
+Тому у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/food_research/products_research.py products_research.py]) реалізовані функції,що забезпечують сортування продуктів за вмістом жиру, холестерину та хлібних одиниць як атрибутів екземплярів класу.
 
 ==== Отриманий результат ====
 Як результат виконання функцій вищезгаданого модуля для різних блоків даних про продукти ми отримали візуалізовані рейтинги продуктів у категоріях за певною характеристикою.
@@ -39,16 +39,20 @@ ADT реалізована в модулі( [https://github.com/sophiashuv/progr
 == Sugar level Data Research ==
 
 ==== Insulin ADT ====
-Попередньо у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/insulin_ADT.py insulin_ADT.py]) реалізовано ADT, а також відповідний йому тестовий модуль 
-([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/test_insulin_ADT.py test_insulin_ADT.py]).
+Попередньо у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/Insulin/insulin_ADT.py insulin_ADT.py]) реалізовано ADT, а також відповідний йому тестовий модуль 
+([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/Insulin/test_insulin_ADT.py test_insulin_ADT.py]).
 ==== Дані, що використовує дослідження: зміни рівня цукру у крові користувача ====
-Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/sugarlevel_research/name_surname.json name_surname.json]) з інформацією про рівень цукру конкретного користувача за час користування програмою. Даний файл створено за допомогую модуля ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/add_user.py add_user.py]). У цьому модулі користувач вводить свої особисті дані, які обробляються. Таким чином, створюється JSON-файл з назвою, що відповідає імені та прізвищу хворого. Потім цей файл у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/add_dayparameters.py add_dayparameters.py]) наповнюється  інформацією про рівень глюкози у крові користувача у різний час.
+Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/flask_glucu/avergun.json avergun.json]) з інформацією про рівень цукру конкретного користувача за час користування програмою. Даний файл створено за допомогую функції creating_json модуля ([https://github.com/sophiashuv/programming_course_project/blob/master/flask_glucu/add.py add.py]). У цьому модулі створюється JSON-файл з назвою, що відповідає логіну хворого. Потім цей файл у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/add_dayparameters.py add_dayparameters.py])за допомогою функції add_user_data наповнюється  інформацією про рівень глюкози у крові користувача у різний час.
 Дані JSON-файл містять наступні характеристики:  
-*	Дата
-*	Час вимірявання цукру
-*	Рівень цукру у крові (ммоль/л)
+*	Логін - login
+*	Дата - date
+*	Час вимірявання цукру() - tome
+*	Рівень цукру у крові (ммоль/л)() - value
+*       Назви спожитих страв - meals
+*	маса страв(г) - grams
+*	Спожита кількість хлібних одиниць - consumed
 Дослідження складається з двох частин: дослідження зміни цукру протягом дня та протягом останніх семи днів. Так хворий може побачити, як змінюються покази рівня глюкози. Також  у випадку різкого спаду або підвищення рівня передбачити ймовірне виникнення відповідно гіпоглікімію та гіперглікімію, а у випадку різких стрибків рівня глюкози, отримати сигнал про необхідність відвідати лікаря.
-У модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/sugarlevel_research/user_diagrams.py user_diagrams.py])реалізовані функції, що забезпечують створення двох діаграм(стовпчикову та секторну), що ілюструють основну суть дослідження: зміну рівня цукру у крові.
+У модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/sugarlevel_research/user_diagrams.py user_diagrams.py])реалізовані функції, що забезпечують створення двох діаграм(стовпчикову та секторну), що ілюструють основну суть дослідження: зміну рівня цукру у крові.
 ==== Отриманий результат ====
 * Приклад, що ілюструє зміну рівня цукру протягом дня
 [[https://github.com/sophiashuv/programming_course_project/blob/master/sugarlevel_research_result/daydiagram.png]]
