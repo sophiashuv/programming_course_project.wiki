@@ -2,7 +2,7 @@
 
 ==== Product ADT ====
 ADT реалізована в модулі( [https://github.com/sophiashuv/programming_course_project/blob/master/scripts/food_research/product.py product.py])
-та містить відповідний тестовий модуль([//https://github.com/sophiashuv/programming_course_project/blob/master/scripts/food_research/test_product.py test_product.py])   в папці food_research.
+та містить відповідний тестовий модуль([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/food_research/test_product.py test_product.py])   в папці food_research.
 
 ==== Дані, що використовує дослідження продуктів ====
 Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/food_research/ru_database.json ru_database.json]) з інформацією про продукти, який отриманий шляхом скрапування веб-сторінок та конвертуванням pdf-таблиці.
@@ -42,7 +42,7 @@ ADT реалізована в модулі( [https://github.com/sophiashuv/progr
 Попередньо у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/Insulin/insulin_ADT.py insulin_ADT.py]) реалізовано ADT, а також відповідний йому тестовий модуль 
 ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/Insulin/test_insulin_ADT.py test_insulin_ADT.py]).
 ==== Дані, що використовує дослідження: зміни рівня цукру у крові користувача ====
-Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/flask_glucu/avergun.json avergun.json]) з інформацією про рівень цукру конкретного користувача за час користування програмою. Даний файл створено за допомогую функції creating_json модуля ([https://github.com/sophiashuv/programming_course_project/blob/master/flask_glucu/add.py add.py]). У цьому модулі створюється JSON-файл з назвою, що відповідає логіну хворого. Потім цей файл у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/scripts/add_dayparameters.py add_dayparameters.py])за допомогою функції add_user_data наповнюється  інформацією про рівень глюкози у крові користувача у різний час.
+Даними є JSON-файл ([https://github.com/sophiashuv/programming_course_project/blob/master/flask_glucu/avergun.json avergun.json]) з інформацією про рівень цукру конкретного користувача за час користування програмою. Даний файл створено за допомогую функції creating_json модуля ([https://github.com/sophiashuv/programming_course_project/blob/master/flask_glucu/add.py add.py]). У цьому модулі створюється JSON-файл з назвою, що відповідає логіну хворого. Потім цей файл у модулі ([https://github.com/sophiashuv/programming_course_project/blob/master/flask_glucu/add.py add.py])за допомогою функції add_user_data наповнюється інформацією про рівень глюкози у крові користувача у різний час.
 Дані JSON-файл містять наступні характеристики:  
 *	Логін - login
 *	Дата - date
